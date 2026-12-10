@@ -1,0 +1,228 @@
+<!doctype html>
+<!-- Fundación Liga Master 90. Sitio estático: HTML, CSS y JavaScript, sin base de datos.
+     type: service · deal: hero photo, nav-mega, close-photo, footer-columns (footer-dark dealt; re-dealt because the close button turned light on the dark ground and read as a second button look), rhythm space, buttons solid, mark wordmark (logo del cliente)
+     palette: colores del club (blanco, azul marino, rojo) con start.mjs brand · type: Red Hat Display / Red Hat Text
+     moment: picture-develops (Inicio, sección Quiénes somos) -->
+<html lang="es" data-type="service" data-radius="soft" data-buttons="solid" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title data-en="Support us: one-off or monthly gift to the Liga Master 90 Foundation">Apóyanos: aporte único o mensual a la Fundación Liga Master 90</title>
+<meta name="description" content="Haz un aporte único o mensual a la Fundación Liga Master 90 y recibe por correo los datos para tu aporte." data-en-content="Make a one-off or monthly gift to the Liga Master 90 Foundation and receive the payment details by email.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Apóyanos: aporte único o mensual a la Fundación Liga Master 90">
+<meta property="og:description" content="Haz un aporte único o mensual a la Fundación Liga Master 90 y recibe por correo los datos para tu aporte.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f7f6f2">
+<!-- <link rel="canonical" href="https://(dominio de la fundación)/"> -->
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400..700&family=Red+Hat+Text:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #f7f6f2; --p-surface: #ecebe5; --p-ink: #121a2e; --p-muted: #606574;
+  --p-accent: #0c2d74; --p-accent-ink: #f7f6f2; --p-action: #0c2d74; --p-action-ink: #f7f6f2;
+  --p-inv-bg: #121a2e; --p-inv-surface: #1f273a; --p-inv-ink: #f7f6f2; --p-inv-muted: #979ba2;
+  --p-inv-accent: #f7f6f2; --p-inv-accent-ink: #121a2e; --p-inv-action: #f7f6f2; --p-inv-action-ink: #121a2e;
+  --font-display: "Red Hat Display", system-ui, sans-serif;
+  --font-text: "Red Hat Text", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.025em;
+  --display-tracking-xl: -0.035em;
+}
+</style>
+<link rel="stylesheet" href="assets/css/sitio.css">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script src="assets/js/config.js"></script>
+<script src="datos/ayudas.js"></script>
+<script src="datos/noticias.js"></script>
+<script src="assets/js/sitio.js"></script>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top" data-en="Skip to content">Saltar al contenido</a>
+    <a class="nav__logo" href="index.html"><img src="img/logo.svg" alt="" width="32" height="32">Liga Master 90</a>
+    <nav class="nav__links" aria-label="Principal" data-en-aria-label="Main">
+      <div class="nav__item"><a class="nav__link" href="index.html" data-en="Home">Inicio</a></div>
+      <div class="nav__item"><a class="nav__link" href="nosotros.html" data-en="About">Nosotros</a></div>
+      <div class="nav__item">
+        <a class="nav__link" href="ayudas.html"><span data-en="Aid">Ayudas</span> <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <div class="menu-col span-4">
+              <p class="t-label" data-en="Who we help">A quién ayudamos</p>
+              <a href="ayudas.html?tipo=exjugadores#lista"><span data-en="Former players" style="color:inherit;font-size:inherit;font-weight:500">Ex jugadores</span><span data-en="Teammates who need a hand">Compañeros que necesitan una mano</span></a>
+              <a href="ayudas.html?tipo=comunidad#lista"><span data-en="Community" style="color:inherit;font-size:inherit;font-weight:500">Comunidad</span><span data-en="Low-income families in Quito">Familias de bajos recursos en Quito</span></a>
+            </div>
+            <div class="menu-col span-4">
+              <p class="t-label" data-en="Get involved">Participa</p>
+              <a href="noticias.html"><span data-en="News and drives" style="color:inherit;font-size:inherit;font-weight:500">Noticias y campañas</span><span data-en="Matches and donation drives">Partidos y colectas abiertas</span></a>
+              <a href="apoyanos.html#formas"><span data-en="Ways to give" style="color:inherit;font-size:inherit;font-weight:500">Formas de aportar</span><span data-en="One-off or monthly">Aporte único o mensual</span></a>
+            </div>
+            <a class="menu-card span-3 start-10" href="ayudas.html">
+              <div class="panel"><img class="frame__img" src="img/ayuda-comunidad.jpg" alt="Entrega de ayuda de la fundación" data-en-alt="Aid delivered by the foundation"></div>
+              <span class="t-card" data-en="Every aid we have delivered">Todas las ayudas entregadas</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="noticias.html" data-en="News">Noticias</a></div>
+    </nav>
+    <div class="nav__actions">
+      <button class="lm-idioma" type="button" data-idioma aria-label="View this page in English" lang="en">EN</button>
+      <a class="btn btn--primary" href="apoyanos.html#formulario" data-en="Make a donation<svg class=&quot;m-arrow&quot; viewBox=&quot;0 0 12 12&quot; aria-hidden=&quot;true&quot;><path class=&quot;m-arrow__stem&quot; d=&quot;M1 6h8&quot;/><path class=&quot;m-arrow__head&quot; d=&quot;M4.5 2.5 8 6l-3.5 3.5&quot;/></svg>">Hacer un aporte<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menú" data-en-aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="section lm-largo" id="formas" aria-labelledby="formas-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="span-6 stack-5">
+          <h1 id="formas-h" class="lm-titulo" data-en="Support the foundation">Apoya a la fundación</h1>
+          <p class="t-lead" data-en="Every gift goes to a specific aid for former players or families in Quito, and we publish each delivery on the Aid page.">Cada aporte va a una ayuda concreta para ex jugadores o familias de Quito, y publicamos cada entrega en la página de Ayudas.</p>
+          <ul class="rows">
+            <li><span class="rows__name" data-en="One-off gift">Aporte único</span><p data-en="Once, for an open drive or wherever it is needed most.">Una sola vez, para una campaña abierta o para donde más se necesite.</p></li>
+            <li><span class="rows__name" data-en="Monthly gift">Aporte mensual</span><p data-en="The same amount every month. You can stop whenever you want by writing to us.">El mismo monto cada mes. Puedes suspenderlo cuando quieras escribiéndonos.</p></li>
+            <li><span class="rows__name" data-en="Goods">Donaciones en especie</span><p data-en="Food, clothing, school supplies or sports kit for the open drives.">Víveres, ropa, útiles escolares o implementos deportivos para las campañas abiertas.</p></li>
+          </ul>
+        </div>
+        <div class="frame frame--photo frame--split span-6 start-7"><img class="frame__img" src="img/apoyanos.jpg" alt="Voluntarios de la fundación preparando donaciones" data-en-alt="Foundation volunteers preparing donations" data-source="client" data-subject="voluntarios con donaciones"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section lm-largo" id="formulario" aria-labelledby="form-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="span-5 stack-5">
+          <div class="section-head">
+            <h2 id="form-h" data-en="Donation form">Formulario de aporte</h2>
+            <p data-en="Fill in the form and we will email you the payment details. If you leave your WhatsApp, we also confirm there.">Completa el formulario y te enviaremos por correo los datos para tu aporte. Si dejas tu WhatsApp, también te confirmamos por ahí.</p>
+          </div>
+          <ol class="rows">
+            <li><span class="rows__name" data-en="1. You fill in the form">1. Llenas el formulario</span><p data-en="Amount, how often and your details.">Monto, frecuencia y tus datos.</p></li>
+            <li><span class="rows__name" data-en="2. You get an email">2. Recibes un correo</span><p data-en="With the bank details and the steps to give.">Con los datos bancarios y los pasos para aportar.</p></li>
+            <li><span class="rows__name" data-en="3. We confirm on WhatsApp">3. Te confirmamos por WhatsApp</span><p data-en="And we tell you which aid your gift went to.">Y te contamos a qué ayuda fue tu aporte.</p></li>
+          </ol>
+        </div>
+        <!-- El formulario se envía a enviar.php (necesita un hosting con PHP). Allí se configura el correo de la fundación. -->
+        <form class="form span-6 start-7" id="form-aporte" action="enviar.php" method="post" novalidate>
+          <fieldset class="lm-frecuencia">
+            <legend data-en="How often">Frecuencia</legend>
+            <div class="lm-frecuencia__opciones">
+              <label class="lm-opcion"><input type="radio" name="frecuencia" value="unico" checked><strong data-en="One-off gift">Aporte único</strong><span data-en="Just once">Una sola vez</span></label>
+              <label class="lm-opcion"><input type="radio" name="frecuencia" value="mensual"><strong data-en="Monthly gift">Aporte mensual</strong><span data-en="Every month">Cada mes</span></label>
+            </div>
+          </fieldset>
+          <div class="field field--full"><label for="f-monto" data-en="Amount in US dollars">Monto en dólares</label>
+            <div class="lm-montos" role="group" aria-label="Montos sugeridos" data-en-aria-label="Suggested amounts">
+              <button type="button" data-monto="10" aria-pressed="false">$10</button>
+              <button type="button" data-monto="25" aria-pressed="false">$25</button>
+              <button type="button" data-monto="50" aria-pressed="false">$50</button>
+              <button type="button" data-monto="100" aria-pressed="false">$100</button>
+            </div>
+            <input id="f-monto" name="monto" type="text" inputmode="decimal" autocomplete="off" required pattern="[0-9]+([.,][0-9]{1,2})?" aria-describedby="f-monto-err">
+            <p class="field__error" id="f-monto-err" hidden data-en="Write the amount as a number, for example 25.">Escribe el monto en números, por ejemplo 25.</p></div>
+          <div class="field"><label for="f-nombre" data-en="Full name">Nombre y apellido</label>
+            <input id="f-nombre" name="nombre" type="text" autocomplete="name" required aria-describedby="f-nombre-err">
+            <p class="field__error" id="f-nombre-err" hidden data-en="Write your name.">Escribe tu nombre.</p></div>
+          <div class="field"><label for="f-correo" data-en="Email">Correo electrónico</label>
+            <input id="f-correo" name="correo" type="email" autocomplete="email" inputmode="email" required aria-describedby="f-correo-err">
+            <p class="field__error" id="f-correo-err" hidden data-en="Write an email address with an @.">Escribe un correo con @, por ejemplo nombre@gmail.com.</p></div>
+          <div class="field"><label for="f-whatsapp" data-en="WhatsApp (optional)">WhatsApp (opcional)</label>
+            <input id="f-whatsapp" name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" pattern="[\+0-9 \(\)\-]{7,20}" aria-describedby="f-whatsapp-err">
+            <p class="field__error" id="f-whatsapp-err" hidden data-en="Write the number with digits only, for example 0991234567.">Escribe el número solo con dígitos, por ejemplo 0991234567.</p></div>
+          <div class="field"><label for="f-campana" data-en="Where your gift goes">Destino del aporte</label>
+            <select id="f-campana" name="campana">
+              <option value="general" data-en="Wherever it is needed most">Donde más se necesite</option>
+              <option value="exjugadores" data-en="Support for former players">Apoyo a ex jugadores</option>
+              <option value="comunidad" data-en="Aid for families in Quito">Ayuda a familias de Quito</option>
+            </select></div>
+          <div class="field field--full"><label for="f-mensaje" data-en="Message (optional)">Mensaje (opcional)</label>
+            <textarea id="f-mensaje" name="mensaje" rows="3"></textarea></div>
+          <div class="lm-trampa" aria-hidden="true"><label for="f-web">Web</label><input id="f-web" name="web" type="text" tabindex="-1" autocomplete="off"></div>
+          <input type="hidden" name="idioma" value="es">
+          <div class="btn-row"><button class="btn btn--primary" type="submit" data-en="Make a donation">Hacer un aporte</button></div>
+          <p class="form__status" role="status" data-form-status></p>
+          <p class="t-small muted" data-en="We reply within two working days. We only use your details to process your gift.">Respondemos en un máximo de dos días hábiles. Usamos tus datos solo para gestionar tu aporte.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="section lm-largo" id="empresas" aria-labelledby="empresas-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="span-6 stack-5">
+          <div class="section-head">
+            <h2 id="empresas-h" data-en="Companies and allies">Empresas y aliados</h2>
+            <p data-en="Companies in Ecuador and abroad can sponsor a drive, a match or a monthly aid. We send a report of each delivery with its photographs.">Empresas del Ecuador y del exterior pueden auspiciar una campaña, un partido o una ayuda mensual. Enviamos un informe de cada entrega con sus fotos.</p>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn--secondary" href="mailto:contacto@ligamaster90.example?subject=Alianza%20con%20la%20fundaci%C3%B3n" data-correo data-en="Email the foundation">Escribir a la fundación</a>
+          </div>
+        </div>
+        <div class="frame frame--photo frame--split span-6 start-7"><img class="frame__img" src="img/ayuda-exjugadores.jpg" alt="Partido benéfico de la fundación" data-en-alt="The foundation's charity match" loading="lazy" data-source="client" data-subject="partido benéfico"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--photo">
+      <div class="section-head--split">
+        <div>
+          <h2 id="close-h" data-en="Support the foundation">Apoya a la fundación</h2>
+          <p class="t-lead" data-en="A one-off or monthly gift reaches former players and families in Quito.">Un aporte único o mensual llega a ex jugadores y a familias de Quito.</p>
+        </div>
+        <a class="btn btn--primary" href="apoyanos.html#formulario" data-en="Make a donation<svg class=&quot;m-arrow&quot; viewBox=&quot;0 0 12 12&quot; aria-hidden=&quot;true&quot;><path class=&quot;m-arrow__stem&quot; d=&quot;M1 6h8&quot;/><path class=&quot;m-arrow__head&quot; d=&quot;M4.5 2.5 8 6l-3.5 3.5&quot;/></svg>">Hacer un aporte<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <div class="close__media"><img src="img/cierre.jpg" alt="Ex jugadores de la fundación en la cancha" data-en-alt="Former players of the foundation on the pitch" loading="lazy" data-source="client" data-subject="ex jugadores en la cancha"></div>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="index.html"><img src="img/logo.svg" alt="" width="32" height="32">Liga Master 90</a>
+          <p class="footer__lede" data-en="Foundation of former Liga Deportiva Universitaria players, Quito, Ecuador.">Fundación de ex jugadores de Liga Deportiva Universitaria, Quito, Ecuador.</p>
+        </div>
+        <div class="span-2 start-6 footer__col"><h3 data-en="Foundation">Fundación</h3><ul>
+          <li><a href="nosotros.html" data-en="About">Nosotros</a></li>
+          <li><a href="ayudas.html" data-en="Aid">Ayudas</a></li>
+          <li><a href="noticias.html" data-en="News">Noticias</a></li></ul></div>
+        <div class="span-2 footer__col"><h3 data-en="Support us">Apóyanos</h3><ul>
+          <li><a href="apoyanos.html#formas" data-en="Ways to give">Formas de aportar</a></li>
+          <li><a href="apoyanos.html#empresas" data-en="Companies">Empresas</a></li>
+          <li><a href="apoyanos.html#formulario" data-en="Donation form">Formulario</a></li></ul></div>
+        <div class="span-3 footer__col"><h3 data-en="Contact">Contacto</h3><ul>
+          <li><a href="mailto:contacto@ligamaster90.example" data-correo data-en="Send an email">Escribir un correo</a></li>
+          <li><a href="https://wa.me/" hidden data-whatsapp="Hola, quiero información sobre la Fundación Liga Master 90." data-whatsapp-en="Hello, I would like information about the Liga Master 90 Foundation." data-en="Write on WhatsApp">Escribir por WhatsApp</a></li>
+          <li data-redes></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Fundación Liga Master 90 &nbsp; <a href="privacidad.html" data-en="Privacy">Privacidad</a></span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+</body>
+</html>

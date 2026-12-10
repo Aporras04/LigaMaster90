@@ -1,0 +1,8 @@
+<!-- LOGO PROVISIONAL: reemplace este archivo por el logo de la fundación (mismo nombre: logo.svg, o cambie la ruta en las páginas) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Liga Master 90">
+  <circle cx="32" cy="32" r="31" fill="#0c2d74"/>
+  <circle cx="32" cy="32" r="26" fill="none" stroke="#f7f6f2" stroke-width="2"/>
+  <path d="M6 38h52" stroke="#c8202f" stroke-width="5"/>
+  <text x="32" y="31" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#f7f6f2">LM</text>
+  <text x="32" y="52" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#f7f6f2">90</text>
+</svg>

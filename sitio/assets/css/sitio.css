@@ -1,0 +1,95 @@
+/* ==========================================================================
+   Fundación Liga Master 90: estilos propios del sitio (sobre assets/system.css)
+   ========================================================================== */
+
+/* logo provisional en la barra y el pie: reemplace img/logo.svg por el logo real */
+.nav__logo img { width: 32px; height: 32px; flex: none; }
+.nav__logo { gap: var(--s-3); }
+
+/* botón de idioma */
+.lm-idioma { min-width: 44px; height: var(--btn-h, 44px); padding: 0 var(--s-3); border: 1px solid var(--line-strong); border-radius: var(--r-btn); background: transparent; color: var(--ink); font: 500 15px/1 var(--font-text); cursor: pointer; }
+.lm-idioma:hover { border-color: var(--ink); }
+
+/* hero: el texto sobre la parte oscura y tranquila de la foto */
+.hero--photo h1 { max-width: 13ch; }
+
+/* la foto que se revela (momento "picture-develops") */
+.develop { margin: 0; border-radius: var(--r-lg); overflow: hidden; height: min(560px, var(--ly-fit, 560px)); }
+.develop > img { display: block; width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 1023px) { .develop { height: auto; aspect-ratio: 4 / 3; margin-top: var(--s-7); } }
+
+/* las dos áreas de ayuda */
+.lm-frentes .tile__media { --tile-ratio: 3 / 2; }
+.lm-frentes .tile ul { margin: 0; padding-left: 1.2em; display: grid; gap: var(--s-2); }
+
+/* listas de ayudas y noticias */
+.lm-lista { row-gap: var(--s-8); }
+@media (max-width: 639px) { .lm-lista { row-gap: var(--s-7); } }
+.lm-item h3 { font: 500 var(--t-card)/1.3 var(--font-text); letter-spacing: -0.01em; margin: 0; }
+.lm-item > p { margin: 0; }
+.lm-meta { display: flex; gap: var(--s-2); color: var(--muted); font-size: var(--t-small); margin-bottom: calc(-1 * var(--s-2)) !important; }
+.lm-evento { font-weight: 500; }
+.lm-ejemplo { position: absolute; top: var(--s-3); left: var(--s-3); padding: 4px 10px; border-radius: 999px; background: #fff3c4; color: #3d2e00; font: 500 13px/1.3 var(--font-text); }
+.lm-vacio { color: var(--muted); grid-column: 1 / -1; }
+
+/* filtros */
+.lm-filtros { display: flex; flex-wrap: wrap; gap: var(--s-2); margin-bottom: var(--s-7); }
+.lm-filtros button, .lm-montos button {
+  height: 44px; padding: 0 var(--s-5); border-radius: 999px; border: 1px solid var(--line-strong);
+  background: transparent; color: var(--ink); font: 500 15px/1 var(--font-text); cursor: pointer;
+  transition: background var(--dur, 160ms) var(--ease, ease), color var(--dur, 160ms) var(--ease, ease);
+}
+.lm-filtros button:hover, .lm-montos button:hover { border-color: var(--ink); }
+.lm-filtros button[aria-pressed="true"], .lm-montos button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+
+/* páginas internas: secciones que crecen con su contenido (listas que se siguen llenando) */
+main > section.lm-largo, main > .section.lm-largo { height: auto !important; min-height: 100svh; }
+.lm-cabecera { padding-top: calc(var(--nav) + var(--s-9)); padding-bottom: var(--s-8); }
+.lm-cabecera h1 { font-family: var(--font-display); font-weight: var(--display-weight); letter-spacing: var(--display-tracking); font-size: var(--t-h2); line-height: 1.08; margin: 0 0 var(--s-4); max-width: 18ch; }
+.lm-cabecera p { font-size: var(--t-lead); line-height: 1.5; max-width: 60ch; margin: 0; }
+
+/* formulario de aporte */
+.lm-frecuencia { grid-column: 1 / -1; border: 0; padding: 0; margin: 0; display: grid; gap: var(--s-2); }
+.lm-frecuencia legend { font-size: var(--t-small); font-weight: 500; margin-bottom: var(--s-2); padding: 0; }
+.lm-frecuencia__opciones { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-3); }
+.lm-opcion { position: relative; display: grid; gap: 4px; padding: var(--s-4) var(--s-5); border: 1px solid var(--line-strong); border-radius: var(--r-md); cursor: pointer; font-size: var(--t-body); }
+.lm-opcion input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
+.lm-opcion strong { font-weight: 500; }
+.lm-opcion span { color: var(--muted); font-size: var(--t-small); font-weight: 400; }
+.lm-opcion:has(input:checked) { border: 2px solid var(--action); padding: calc(var(--s-4) - 1px) calc(var(--s-5) - 1px); }
+.lm-opcion:has(input:focus-visible) { outline: 2px solid var(--action); outline-offset: 2px; }
+.lm-montos { display: flex; flex-wrap: wrap; gap: var(--s-2); }
+.lm-trampa { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+@media (max-width: 639px) { .lm-frecuencia__opciones { grid-template-columns: 1fr; } }
+
+/* bloques de texto de Nosotros */
+.lm-columnas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-8) var(--card-gap, 24px); }
+.lm-columnas h3 { font: 500 var(--t-card)/1.3 var(--font-text); margin: 0 0 var(--s-3); }
+.lm-columnas p { margin: 0; }
+@media (max-width: 1023px) { .lm-columnas { grid-template-columns: minmax(0, 1fr); gap: var(--s-6); } }
+
+/* redes sociales del pie */
+[data-redes] { display: flex; flex-wrap: wrap; gap: var(--s-4); }
+
+/* título principal de las páginas internas */
+.lm-titulo { font-family: var(--font-display); font-weight: var(--display-weight); letter-spacing: var(--display-tracking); font-size: var(--t-h2); line-height: 1.08; margin: 0; max-width: 20ch; }
+
+/* encabezado con enlace a la derecha: la misma distancia al contenido que los demás */
+.section-head--row { margin-bottom: var(--head-gap); }
+
+/* tableta y teléfono: la foto queda arriba y el texto debajo, sobre el fondo claro, en tinta oscura */
+@media (max-width: 1023px) {
+  .hero--photo[data-box="none"][data-tone] { color: var(--p-ink); --ink: var(--p-ink); --muted: var(--p-muted);
+    --line: color-mix(in oklab, var(--p-ink) 11%, transparent); --line-strong: color-mix(in oklab, var(--p-ink) 20%, transparent); }
+}
+/* teléfono: las tarjetas de ayudas y noticias en una sola columna */
+@media (max-width: 639px) {
+  .grid.lm-lista > .tile { grid-column: 1 / -1; }
+  .nav:not(.is-open) .nav__actions .btn--primary { padding-inline: var(--s-4); }
+}
+@media (min-width: 640px) and (max-width: 1023px) { .lm-frentes .tile__media { --tile-ratio: 4 / 5; } }
+@media (max-width: 639px) { .nav:not(.is-open) .nav__actions .btn--primary { display: none; } }
+@media (max-width: 639px) {
+  .hero--photo { --photo: 36svh; }
+  #noticias .lm-lista .tile__media { --tile-ratio: 3 / 2; }
+}
